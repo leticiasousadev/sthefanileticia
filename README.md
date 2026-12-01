@@ -17,12 +17,16 @@ Building digital solutions through technology, problem-solving and continuous le
 
 I'm a technology professional working with **CRM platforms, systems implementation, technical support, integrations and process automation**.
 
-My experience involves understanding business needs, configuring and implementing systems, investigating technical issues, and connecting tools to make workflows more efficient. I'm also expanding my software development skills across **Frontend and Backend**, with a focus on building practical solutions.
+My experience involves understanding business needs, configuring and implementing systems, investigating technical issues, and connecting tools to make workflows more efficient. I'm also developing my software engineering skills across **Frontend and Backend**, with a focus on building practical solutions.
 
 - Systems implementation, configuration and process improvement
 - CRM platforms, APIs, webhooks and third-party integrations
 - Workflow automation and technical problem-solving
 - Continuous learning through hands-on development projects
+
+## Education
+
+🎓 **Computer Science** — Currently pursuing my degree.
 
 ## Tech stack
 
